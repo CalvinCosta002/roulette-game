@@ -1,0 +1,8 @@
+{
+  "name": "Pose Roulette",
+  "description": "Media day pose spinner for 8-round team photoshoots with zero repeats, fast image preloading, and a touch-friendly full-screen swipe viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <rect width="360" height="480" fill="#ECE8E1"/>
+  <ellipse cx="180" cy="422" rx="92" ry="12" fill="#121316" fill-opacity="0.09"/>
+  <line x1="28" y1="416" x2="332" y2="416" stroke="#121316" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Framing corner marks -->
+  <path d="M24 44 V24 H44 M316 24 H336 V44 M24 436 V456 H44 M316 456 H336 V436" stroke="#121316" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="86" y="384" width="188" height="10" rx="5" fill="#121316" fill-opacity="0.14"/>
+  
+    <circle cx="176" cy="148" r="25" fill="#18191D"/>
+    <path d="M144 184 L208 184 L212 288 L142 288 Z" fill="#18191D"/>
+    <!-- Crossed legs on floor -->
+    <line x1="154" y1="284" x2="104" y2="344" stroke="#18191D" stroke-width="23" stroke-linecap="round"/> <line x1="104" y1="344" x2="196" y2="368" stroke="#18191D" stroke-width="20" stroke-linecap="round"/>
+    <line x1="200" y1="284" x2="254" y2="344" stroke="#18191D" stroke-width="23" stroke-linecap="round"/> <line x1="254" y1="344" x2="160" y2="372" stroke="#2B2D33" stroke-width="20" stroke-linecap="round"/>
+    <!-- Hands resting on knees -->
+    <line x1="144" y1="194" x2="118" y2="266" stroke="#18191D" stroke-width="18" stroke-linecap="round"/> <line x1="118" y1="266" x2="112" y2="332" stroke="#18191D" stroke-width="16" stroke-linecap="round"/>
+    <line x1="208" y1="194" x2="236" y2="266" stroke="#18191D" stroke-width="18" stroke-linecap="round"/> <line x1="236" y1="266" x2="246" y2="332" stroke="#18191D" stroke-width="16" stroke-linecap="round"/>
+  
+  
+    <circle cx="112" cy="332" r="5" fill="#E5392B"/> <circle cx="246" cy="332" r="5" fill="#E5392B"/>
+  
+</svg>

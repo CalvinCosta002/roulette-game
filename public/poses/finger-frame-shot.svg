@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <rect width="360" height="480" fill="#EAE7EC"/>
+  <ellipse cx="180" cy="422" rx="92" ry="12" fill="#121316" fill-opacity="0.09"/>
+  <line x1="28" y1="416" x2="332" y2="416" stroke="#121316" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Framing corner marks -->
+  <path d="M24 44 V24 H44 M316 24 H336 V44 M24 436 V456 H44 M316 456 H336 V436" stroke="#121316" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+  
+    <path d="M136 92 H158 M136 92 V114 M224 132 H202 M224 132 V110" stroke="#E5392B" stroke-width="3.5" stroke-linecap="round"/>
+  
+  
+    <circle cx="180" cy="112" r="28" fill="#18191D"/>
+    <path d="M134 156 L226 156 L216 300 L144 300 Z" fill="#18191D"/>
+    <!-- Arms raised making camera finger frame -->
+    <line x1="136" y1="168" x2="104" y2="134" stroke="#18191D" stroke-width="19" stroke-linecap="round"/> <line x1="104" y1="134" x2="138" y2="104" stroke="#18191D" stroke-width="17" stroke-linecap="round"/>
+    <line x1="224" y1="168" x2="256" y2="134" stroke="#18191D" stroke-width="19" stroke-linecap="round"/> <line x1="256" y1="134" x2="222" y2="104" stroke="#18191D" stroke-width="17" stroke-linecap="round"/>
+  
+  
+</svg>

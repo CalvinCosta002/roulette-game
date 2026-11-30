@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <rect width="360" height="480" fill="#E5E7EB"/>
+  <ellipse cx="180" cy="422" rx="92" ry="12" fill="#121316" fill-opacity="0.09"/>
+  <line x1="28" y1="416" x2="332" y2="416" stroke="#121316" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Framing corner marks -->
+  <path d="M24 44 V24 H44 M316 24 H336 V44 M24 436 V456 H44 M316 456 H336 V436" stroke="#121316" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+  
+  
+    <ellipse cx="180" cy="422" rx="64" ry="8" fill="#121316" fill-opacity="0.06"/>
+    <circle cx="180" cy="78" r="24" fill="#18191D"/>
+    <path d="M150 114 L210 114 L202 212 L158 212 Z" fill="#18191D"/>
+    <!-- Raised V arms -->
+    <line x1="152" y1="122" x2="108" y2="76" stroke="#18191D" stroke-width="19" stroke-linecap="round"/> <line x1="108" y1="76" x2="94" y2="46" stroke="#18191D" stroke-width="17" stroke-linecap="round"/>
+    <line x1="208" y1="122" x2="252" y2="76" stroke="#18191D" stroke-width="19" stroke-linecap="round"/> <line x1="252" y1="76" x2="266" y2="46" stroke="#18191D" stroke-width="17" stroke-linecap="round"/>
+    <!-- Bent jump legs -->
+    <line x1="164" y1="212" x2="136" y2="282" stroke="#18191D" stroke-width="23" stroke-linecap="round"/> <line x1="136" y1="282" x2="152" y2="344" stroke="#18191D" stroke-width="19" stroke-linecap="round"/>
+    <line x1="196" y1="212" x2="226" y2="276" stroke="#18191D" stroke-width="23" stroke-linecap="round"/> <line x1="226" y1="276" x2="204" y2="336" stroke="#18191D" stroke-width="19" stroke-linecap="round"/>
+  
+  
+    <path d="M180 374 V348 M170 358 L180 346 L190 358" stroke="#E5392B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="94" cy="46" r="5" fill="#E5392B"/> <circle cx="266" cy="46" r="5" fill="#E5392B"/>
+  
+</svg>

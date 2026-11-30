@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <rect width="360" height="480" fill="#EAE7EC"/>
+  <ellipse cx="180" cy="422" rx="92" ry="12" fill="#121316" fill-opacity="0.09"/>
+  <line x1="28" y1="416" x2="332" y2="416" stroke="#121316" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Framing corner marks -->
+  <path d="M24 44 V24 H44 M316 24 H336 V44 M24 436 V456 H44 M316 456 H336 V436" stroke="#121316" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+  
+  
+    <circle cx="180" cy="92" r="25" fill="#18191D"/>
+    <path d="M146 130 L214 130 L204 238 L156 238 Z" fill="#18191D"/>
+    <!-- Wide confident stance -->
+    <line x1="164" y1="238" x2="142" y2="326" stroke="#18191D" stroke-width="24" stroke-linecap="round"/> <line x1="142" y1="326" x2="130" y2="410" stroke="#18191D" stroke-width="20" stroke-linecap="round"/>
+    <line x1="196" y1="238" x2="218" y2="326" stroke="#18191D" stroke-width="24" stroke-linecap="round"/> <line x1="218" y1="326" x2="230" y2="410" stroke="#18191D" stroke-width="20" stroke-linecap="round"/>
+    <!-- Elbows out, hands on hips -->
+    <line x1="146" y1="140" x2="108" y2="188" stroke="#18191D" stroke-width="18" stroke-linecap="round"/> <line x1="108" y1="188" x2="156" y2="222" stroke="#18191D" stroke-width="17" stroke-linecap="round"/>
+    <line x1="214" y1="140" x2="252" y2="188" stroke="#18191D" stroke-width="18" stroke-linecap="round"/> <line x1="252" y1="188" x2="204" y2="222" stroke="#18191D" stroke-width="17" stroke-linecap="round"/>
+  
+  
+    <circle cx="156" cy="222" r="5" fill="#E5392B"/> <circle cx="204" cy="222" r="5" fill="#E5392B"/>
+  
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <rect width="360" height="480" fill="#E5E7EB"/>
+  <ellipse cx="180" cy="422" rx="92" ry="12" fill="#121316" fill-opacity="0.09"/>
+  <line x1="28" y1="416" x2="332" y2="416" stroke="#121316" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Framing corner marks -->
+  <path d="M24 44 V24 H44 M316 24 H336 V44 M24 436 V456 H44 M316 456 H336 V436" stroke="#121316" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+  
+    <rect x="148" y="98" width="28" height="14" rx="4" fill="#F7F7F5" stroke="#E5392B" stroke-width="2.5"/>
+    <rect x="184" y="98" width="28" height="14" rx="4" fill="#F7F7F5" stroke="#E5392B" stroke-width="2.5"/>
+    <line x1="176" y1="104" x2="184" y2="104" stroke="#E5392B" stroke-width="2.5"/>
+  
+  
+    <circle cx="180" cy="110" r="32" fill="#18191D"/>
+    <path d="M126 164 L234 164 L244 334 L116 334 Z" fill="#18191D"/>
+    <!-- Raised arm adjusting frames -->
+    <line x1="130" y1="178" x2="94" y2="242" stroke="#18191D" stroke-width="22" stroke-linecap="round"/> <line x1="94" y1="242" x2="126" y2="304" stroke="#18191D" stroke-width="20" stroke-linecap="round"/>
+    <line x1="230" y1="178" x2="268" y2="146" stroke="#18191D" stroke-width="22" stroke-linecap="round"/> <line x1="268" y1="146" x2="216" y2="108" stroke="#18191D" stroke-width="18" stroke-linecap="round"/>
+  
+  <circle cx="216" cy="108" r="5" fill="#E5392B"/>
+</svg>

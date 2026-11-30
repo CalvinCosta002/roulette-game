@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <rect width="360" height="480" fill="#E8EAE6"/>
+  <ellipse cx="180" cy="422" rx="92" ry="12" fill="#121316" fill-opacity="0.09"/>
+  <line x1="28" y1="416" x2="332" y2="416" stroke="#121316" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Framing corner marks -->
+  <path d="M24 44 V24 H44 M316 24 H336 V44 M24 436 V456 H44 M316 456 H336 V436" stroke="#121316" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+  
+  
+    <circle cx="182" cy="146" r="26" fill="#18191D"/>
+    <path d="M148 184 L216 184 L210 278 L154 278 Z" fill="#18191D"/>
+    <!-- Deep editorial crouch -->
+    <line x1="162" y1="276" x2="120" y2="334" stroke="#18191D" stroke-width="24" stroke-linecap="round"/> <line x1="120" y1="334" x2="146" y2="410" stroke="#18191D" stroke-width="21" stroke-linecap="round"/>
+    <line x1="204" y1="276" x2="244" y2="322" stroke="#18191D" stroke-width="24" stroke-linecap="round"/> <line x1="244" y1="322" x2="226" y2="410" stroke="#18191D" stroke-width="21" stroke-linecap="round"/>
+    <!-- Forearms on knees, hands clasped -->
+    <line x1="150" y1="194" x2="126" y2="262" stroke="#18191D" stroke-width="18" stroke-linecap="round"/> <line x1="126" y1="262" x2="176" y2="276" stroke="#18191D" stroke-width="16" stroke-linecap="round"/>
+    <line x1="214" y1="194" x2="236" y2="262" stroke="#18191D" stroke-width="18" stroke-linecap="round"/> <line x1="236" y1="262" x2="184" y2="276" stroke="#18191D" stroke-width="16" stroke-linecap="round"/>
+  
+  
+    <path d="M182 88 V108 M174 100 L182 110 L190 100" stroke="#E5392B" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="180" cy="276" r="5" fill="#E5392B"/>
+  
+</svg>

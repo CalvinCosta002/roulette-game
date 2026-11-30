@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <rect width="360" height="480" fill="#EAEAE4"/>
+  <ellipse cx="180" cy="422" rx="92" ry="12" fill="#121316" fill-opacity="0.09"/>
+  <line x1="28" y1="416" x2="332" y2="416" stroke="#121316" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Framing corner marks -->
+  <path d="M24 44 V24 H44 M316 24 H336 V44 M24 436 V456 H44 M316 456 H336 V436" stroke="#121316" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+  
+  
+    <!-- Torso slight angle -->
+    <path d="M148 136 L214 138 L206 242 L154 242 Z" fill="#18191D" rx="14"/>
+    <circle cx="182" cy="96" r="26" fill="#18191D"/>
+    <!-- Legs crossed casual -->
+    <line x1="166" y1="242" x2="158" y2="330" stroke="#18191D" stroke-width="24" stroke-linecap="round"/> <line x1="158" y1="330" x2="152" y2="410" stroke="#18191D" stroke-width="20" stroke-linecap="round"/>
+    <line x1="196" y1="242" x2="208" y2="325" stroke="#18191D" stroke-width="24" stroke-linecap="round"/> <line x1="208" y1="325" x2="186" y2="408" stroke="#18191D" stroke-width="20" stroke-linecap="round"/>
+    <!-- Crossed arms -->
+    <line x1="148" y1="148" x2="132" y2="204" stroke="#2B2D33" stroke-width="20" stroke-linecap="round"/> <line x1="132" y1="204" x2="204" y2="196" stroke="#2B2D33" stroke-width="19" stroke-linecap="round"/>
+    <line x1="214" y1="148" x2="226" y2="198" stroke="#3A3D45" stroke-width="20" stroke-linecap="round"/> <line x1="226" y1="198" x2="156" y2="210" stroke="#3A3D45" stroke-width="19" stroke-linecap="round"/>
+  
+  
+    <path d="M222 86 C236 88 242 96 242 106" stroke="#E5392B" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+    <circle cx="182" cy="198" r="5" fill="#E5392B"/>
+  
+</svg>
