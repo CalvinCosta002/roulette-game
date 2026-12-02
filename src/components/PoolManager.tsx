@@ -118,7 +118,7 @@ export function PoolManager({
           </h1>
           <p className="text-sm text-[#62656E]">
             <span className="font-mono-num font-semibold text-[#121316]">{totalActiveCount}</span>{' '}
-            active poses · Keep at least 15 active for an 8-round game without repeats.
+            active poses · Upload more photos anytime or toggle which poses stay in the wheel.
           </p>
         </div>
 

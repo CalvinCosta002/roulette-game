@@ -211,7 +211,7 @@ export function RouletteWheel({
               strokeWidth="1.5"
             />
 
-            {/* 8 Casino Pocket Wedges */}
+            {/* Casino Pocket Wedges */}
             {poses.map((pose, idx) => {
               const startDeg = idx * sliceAngle;
               const endDeg = (idx + 1) * sliceAngle;
@@ -225,19 +225,30 @@ export function RouletteWheel({
 
               return (
                 <g key={`${pose.id}-${idx}`}>
-                  <path
-                    d={describeWedge(
-                      CENTER,
-                      CENTER,
-                      POCKET_OUTER_R,
-                      POCKET_INNER_R,
-                      startDeg,
-                      endDeg
-                    )}
-                    fill={fillColor}
-                    stroke="#D4AF37"
-                    strokeWidth={isWinner ? 2.8 : 1.5}
-                  />
+                  {sliceCount === 1 ? (
+                    <circle
+                      cx={CENTER}
+                      cy={CENTER}
+                      r={(POCKET_OUTER_R + POCKET_INNER_R) / 2}
+                      fill="none"
+                      stroke={fillColor}
+                      strokeWidth={POCKET_OUTER_R - POCKET_INNER_R}
+                    />
+                  ) : (
+                    <path
+                      d={describeWedge(
+                        CENTER,
+                        CENTER,
+                        POCKET_OUTER_R,
+                        POCKET_INNER_R,
+                        startDeg,
+                        endDeg
+                      )}
+                      fill={fillColor}
+                      stroke="#D4AF37"
+                      strokeWidth={isWinner ? 2.8 : 1.5}
+                    />
+                  )}
                   {/* Outer pocket number arc label */}
                   {(() => {
                     const labelPos = polarToCartesian(

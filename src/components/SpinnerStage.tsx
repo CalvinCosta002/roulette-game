@@ -278,7 +278,7 @@ export function SpinnerStage({
                         <div className="flex-1 flex flex-col justify-between gap-2.5 min-w-0">
                           <div className="text-xs text-[#52555E] leading-relaxed">
                             Accept this wheel pick to lock Round {round} and remove it from the
-                            pool, or inspect all 8 slices below.
+                            pool, or inspect all {wheelPoses.length} slices below.
                           </div>
 
                           <div className="flex flex-col sm:flex-row gap-2">
@@ -305,7 +305,7 @@ export function SpinnerStage({
 
                       <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
                         <span className="text-xs text-[#62656E]">
-                          Want a different set of 8? Re-spinning keeps all 8 in the pool.
+                          Want another spin? Re-spinning keeps all {wheelPoses.length} poses in the pool.
                         </span>
                         <button
                           type="button"

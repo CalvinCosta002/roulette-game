@@ -1,8 +1,8 @@
 import type { PoseItem, SessionState } from '../types/pose';
 
-const SESSION_KEY = 'pose_roulette_session_v1';
-const DISABLED_DEFAULTS_KEY = 'pose_roulette_disabled_defaults_v1';
-const CUSTOM_POSES_KEY = 'pose_roulette_custom_poses_v1';
+const SESSION_KEY = 'pose_roulette_session_v2';
+const DISABLED_DEFAULTS_KEY = 'pose_roulette_disabled_defaults_v2';
+const CUSTOM_POSES_KEY = 'pose_roulette_custom_poses_v2';
 
 const DB_NAME = 'pose_roulette_db';
 const DB_VERSION = 1;
